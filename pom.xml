@@ -141,7 +141,6 @@
           <configLocation>google_checks.xml</configLocation>
           <consoleOutput>true</consoleOutput>
           <failsOnError>true</failsOnError>
-          <encoding>${project.build.sourceEncoding}</encoding>
         </configuration>
         <executions>
           <execution>

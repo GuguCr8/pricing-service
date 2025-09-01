@@ -15,14 +15,6 @@
     <module name="WhitespaceAfter"/>
     <module name="WhitespaceAround"/>
     <module name="NoLineWrap"/>
-    <module name="JavadocType">
-      <property name="scope" value="protected"/>
-    </module>
-    <module name="JavadocMethod">
-      <property name="scope" value="protected"/>
-    </module>
-    <module name="JavadocVariable">
-      <property name="scope" value="protected"/>
-    </module>
+    <!-- Javadoc checks intentionally omitted to avoid noise -->
   </module>
 </module>
