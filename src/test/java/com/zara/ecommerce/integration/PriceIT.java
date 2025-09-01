@@ -28,27 +28,31 @@ class PriceIT {
   @Test void T1_2020_06_14_10_00() {
     var b = get("2020-06-14T10:00:00");
     assertThat(b.get("priceList")).isEqualTo(1);
-    assertThat(String.valueOf(b.get("price"))).isEqualTo("35.50");
+    assertThat(new BigDecimal(b.get("price").toString())).isEqualByComparingTo("35.50");
   }
+
   @Test void T2_2020_06_14_16_00() {
     var b = get("2020-06-14T16:00:00");
     assertThat(b.get("priceList")).isEqualTo(2);
-    assertThat(String.valueOf(b.get("price"))).isEqualTo("25.45");
+    assertThat(new BigDecimal(b.get("price").toString())).isEqualByComparingTo("25.45");
   }
+
   @Test void T3_2020_06_14_21_00() {
     var b = get("2020-06-14T21:00:00");
     assertThat(b.get("priceList")).isEqualTo(1);
-    assertThat(String.valueOf(b.get("price"))).isEqualTo("35.50");
+    assertThat(new BigDecimal(b.get("price").toString())).isEqualByComparingTo("35.50");
   }
+
   @Test void T4_2020_06_15_10_00() {
     var b = get("2020-06-15T10:00:00");
     assertThat(b.get("priceList")).isEqualTo(3);
-    assertThat(String.valueOf(b.get("price"))).isEqualTo("30.50");
+    assertThat(new BigDecimal(b.get("price").toString())).isEqualByComparingTo("30.50");
   }
+
   @Test void T5_2020_06_16_21_00() {
     var b = get("2020-06-16T21:00:00");
     assertThat(b.get("priceList")).isEqualTo(4);
-    assertThat(String.valueOf(b.get("price"))).isEqualTo("38.95");
+    assertThat(new BigDecimal(b.get("price").toString())).isEqualByComparingTo("38.95");
   }
 
   @Test void bad_request_when_missing_date() {
